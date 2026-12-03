@@ -1,4 +1,5 @@
 # Neumarkt Coupon Project (PySpark)
+**Interactive demo:** https://huggingface.co/spaces/Areftawana3/Neumarkt-coupon-demo
 
 In this project I analyse two years of grocery shopping data with PySpark. The question
 behind it is one every retailer with a loyalty app has: which customers should get which
