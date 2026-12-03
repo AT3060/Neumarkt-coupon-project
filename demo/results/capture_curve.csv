@@ -1,0 +1,64 @@
+approach,pct,share_found,precision
+Highest spenders (current practice),0,0.0,
+Highest spenders (current practice),5,0.0432,0.1207
+Highest spenders (current practice),10,0.0895,0.125
+Highest spenders (current practice),15,0.179,0.1667
+Highest spenders (current practice),20,0.2407,0.1681
+Highest spenders (current practice),25,0.287,0.1603
+Highest spenders (current practice),30,0.3642,0.1698
+Highest spenders (current practice),35,0.429,0.1714
+Highest spenders (current practice),40,0.4784,0.1672
+Highest spenders (current practice),45,0.5,0.1553
+Highest spenders (current practice),50,0.5525,0.1544
+Highest spenders (current practice),55,0.6111,0.1553
+Highest spenders (current practice),60,0.6698,0.156
+Highest spenders (current practice),65,0.7222,0.1553
+Highest spenders (current practice),70,0.7778,0.1553
+Highest spenders (current practice),75,0.8395,0.1565
+Highest spenders (current practice),80,0.8827,0.1543
+Highest spenders (current practice),85,0.9259,0.1523
+Highest spenders (current practice),90,0.9568,0.1486
+Highest spenders (current practice),95,0.9722,0.1431
+Highest spenders (current practice),100,1.0,0.1398
+Past redemptions,0,0.0,
+Past redemptions,5,0.1852,0.5172
+Past redemptions,10,0.3333,0.4655
+Past redemptions,15,0.429,0.3994
+Past redemptions,20,0.5123,0.3578
+Past redemptions,25,0.5864,0.3276
+Past redemptions,30,0.6543,0.305
+Past redemptions,35,0.7068,0.2824
+Past redemptions,40,0.7222,0.2524
+Past redemptions,45,0.7593,0.2359
+Past redemptions,50,0.7747,0.2166
+Past redemptions,55,0.787,0.2
+Past redemptions,60,0.8179,0.1905
+Past redemptions,65,0.8364,0.1798
+Past redemptions,70,0.8488,0.1694
+Past redemptions,75,0.8704,0.1623
+Past redemptions,80,0.9043,0.158
+Past redemptions,85,0.929,0.1528
+Past redemptions,90,0.963,0.1496
+Past redemptions,95,0.9784,0.144
+Past redemptions,100,1.0,0.1398
+Logistic regression model,0,0.0,
+Logistic regression model,5,0.2191,0.6121
+Logistic regression model,10,0.4043,0.5647
+Logistic regression model,15,0.5154,0.4799
+Logistic regression model,20,0.6358,0.444
+Logistic regression model,25,0.7006,0.3914
+Logistic regression model,30,0.7315,0.341
+Logistic regression model,35,0.784,0.3132
+Logistic regression model,40,0.8179,0.2859
+Logistic regression model,45,0.8364,0.2598
+Logistic regression model,50,0.8549,0.239
+Logistic regression model,55,0.8796,0.2235
+Logistic regression model,60,0.8981,0.2092
+Logistic regression model,65,0.9259,0.1991
+Logistic regression model,70,0.9444,0.1885
+Logistic regression model,75,0.9691,0.1807
+Logistic regression model,80,0.9846,0.1721
+Logistic regression model,85,0.9877,0.1624
+Logistic regression model,90,0.9907,0.1539
+Logistic regression model,95,1.0,0.1471
+Logistic regression model,100,1.0,0.1398

@@ -107,6 +107,7 @@ print("\nLogistic regression: coefficients (standardised features)\n", coef.to_s
 # --- 6) Save ---
 res.to_csv(f"{GOLD}/redemption_model_results.csv", index=False)
 imp.to_csv(f"{GOLD}/redemption_feature_importance.csv", header=["importance"])
+coef.to_csv(f"{GOLD}/redemption_lr_coefficients.csv", header=["coefficient"])
 pdf.to_csv(f"{GOLD}/redemption_test_scores.csv", index=False)
 gbt_model.write().overwrite().save("models/redemption_gbt")
 print("\nSaved results to data/gold and the model to models/redemption_gbt")

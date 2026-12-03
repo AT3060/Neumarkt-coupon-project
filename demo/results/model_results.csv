@@ -1,0 +1,5 @@
+model,roc_auc,pr_auc,precision_top20,lift_top20,redeemers_found_top20
+Baseline: highest spend (current practice),0.56,0.157,0.168,1.205,0.241
+Baseline: past redemptions,0.743,0.373,0.359,2.565,0.512
+Logistic regression,0.825,0.462,0.443,3.168,0.633
+Gradient-boosted trees,0.759,0.42,0.363,2.596,0.519
