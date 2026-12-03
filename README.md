@@ -76,6 +76,29 @@ So I compared the change in spend from before to during each campaign, between t
 non-targeted households in the same segment (difference-in-differences), and tested the
 differences with Welch t-tests. This covered 63,612 household-campaign pairs.
 
+### 6. Predicting who will redeem coupons
+
+For every campaign a household received, I predicted whether it would redeem at least one
+coupon. I only used data from before each campaign started, trained on the 22 earlier
+campaigns and tested on the 8 later ones.
+
+| Approach | ROC-AUC | Redeemers reached with 20% of the coupons |
+|---|---|---|
+| Highest spenders first (current practice) | 0.56 | 24% |
+| Past redemptions first | 0.74 | 51% |
+| Logistic regression | 0.83 | 63% |
+| Gradient-boosted trees | 0.76 | 52% |
+
+Ranking customers by spend is almost random for coupon redemption. Logistic regression
+reached 63% of all redeemers with 20% of the coupons. The boosted trees did worse than the
+simpler model, probably because the training data is small and the test campaigns are later
+in time. The strongest signals were past coupon use, recent activity and how much of the
+household's spend is on the products the campaign has coupons for.
+
+This model predicts redemption, not extra spend. Combined with the result above, it is useful
+for reaching coupon users, but finding customers whose spending actually changes would need
+randomised campaign data.
+
 Result: I could not find a significant increase in total grocery spend in any segment.
 Coupons were redeemed (by about 25% of targeted Loyal Core households in type A campaigns,
 and about 8% in types B and C), but redeeming a coupon is not the same as spending more.
