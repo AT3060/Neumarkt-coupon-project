@@ -137,6 +137,8 @@ because the retailer picked households that were spending above their usual leve
 | `05_customer_features.py` | One row per household (window functions, pivot) |
 | `06_segmentation.py` | K-Means segmentation with Spark MLlib |
 | `07_campaign_impact.py` | Difference-in-differences analysis (broadcast range join, Welch t-tests) |
+| `08_redemption_dataset.py` | One row per household and campaign, features only from before the campaign |
+| `09_redemption_model.py` | Logistic regression and boosted trees, time-based test, comparison with baselines |
 
 ## What I learned
 
